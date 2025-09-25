@@ -1,3 +1,6 @@
+/*
+    Source : https://exercism.org/tracks/c/exercises/difference-of-squares/
+*/
 #include <stdio.h>
 
 unsigned int square_of_sum(unsigned int number)

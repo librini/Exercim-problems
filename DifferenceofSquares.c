@@ -49,5 +49,7 @@ unsigned int	difference_of_squares(unsigned int number)
 {
 	if (number == 1)
 		return (0);
-	return (number);
+	sum_of_squares(number);
+	square_of_sum(number);
+	return (square_of_sum(number) - sum_of_squares(number));
 }
